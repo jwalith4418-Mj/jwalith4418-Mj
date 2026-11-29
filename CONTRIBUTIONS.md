@@ -2,7 +2,7 @@
 
 Snapshot verified **29 November 2026**. Upstream PRs authored by [jwalith4418-Mj](https://github.com/jwalith4418-Mj) since **25 October 2026**; own-account projects are separate.
 
-**100 submitted · 56 merged · 34 open · 10 closed unmerged · 85 repositories.**
+**100 submitted · 56 merged · 33 open · 11 closed unmerged · 85 repositories.**
 
 98 PRs were refreshed through GitHub REST. Two previously archived policy/spam rejections remain in the submitted and closed-unmerged totals, using archived evidence only. Excluding those two leaves **98 submissions**. Open PRs are not claimed accepted.
 
@@ -109,7 +109,7 @@ The original October 25–November 8 program ended at 37/45 submitted PRs. Subse
 | 2026-11-28 | [cschmertz/deptime #80](https://github.com/cschmertz/deptime/pull/80) | Add the remaining verified NumPy migration hints (DT-DATA-08) | Merged |
 | 2026-11-29 | [cubrid-lab/cubrid-cookbook-python #658](https://github.com/cubrid-lab/cubrid-cookbook-python/pull/658) | fix: preserve test results cleanup errors | Open |
 | 2026-11-29 | [Valid/uefn-agent-bridge #25](https://github.com/Valid/uefn-agent-bridge/pull/25) | feat: read CLI command parameters from files or stdin | Open |
-| 2026-11-29 | [chrowe/log-heating-oil-price #64](https://github.com/chrowe/log-heating-oil-price/pull/64) | fix: preserve price precision and select the latest date | Open |
+| 2026-11-29 | [chrowe/log-heating-oil-price #64](https://github.com/chrowe/log-heating-oil-price/pull/64) | fix: preserve price precision and select the latest date | Closed unmerged; superseded by maintainer [PR #65](https://github.com/chrowe/log-heating-oil-price/pull/65) |
 
 ## Verification notes
 

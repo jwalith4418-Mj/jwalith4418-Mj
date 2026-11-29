@@ -33,7 +33,7 @@ Research results, simulation limits, team attribution, and setup instructions li
 
 <a href="CONTRIBUTIONS.md"><img src="assets/contribution-strip.svg?v=2026-11-29" width="100%" alt="100 submitted upstream PRs, 56 merged, 85 repositories; verified November 29, 2026" /></a>
 
-**100 submitted · 56 merged · 34 open · 10 closed unmerged · 85 repositories**
+**100 submitted · 56 merged · 33 open · 11 closed unmerged · 85 repositories**
 
 Snapshot: **29 November 2026**. Upstream contribution activity since **25 October 2026**, including the original program and subsequent manual work. The dated register separates merged, open and closed-unmerged submissions and explains the two archived rejections.
 
