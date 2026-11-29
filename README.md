@@ -31,18 +31,23 @@ Research results, simulation limits, team attribution, and setup instructions li
 
 ## Open-source contributions
 
-<a href="CONTRIBUTIONS.md"><img src="assets/contribution-strip.svg" width="100%" alt="47 submitted upstream PRs, 24 merged, 33 repositories" /></a>
+<a href="CONTRIBUTIONS.md"><img src="assets/contribution-strip.svg?v=2026-11-29" width="100%" alt="100 submitted upstream PRs, 56 merged, 85 repositories; verified November 29, 2026" /></a>
 
-**47 submitted · 24 merged · 18 open · 5 closed unmerged**  
+**100 submitted · 56 merged · 34 open · 10 closed unmerged · 85 repositories**
 
-Snapshot: **11 November 2026, 11:58 IST**. Five PRs closed without merging; two were policy/spam rejections. Counts describe this contribution program, not lifetime GitHub activity.
+Snapshot: **29 November 2026**. Upstream contribution activity since **25 October 2026**, including the original program and subsequent manual work. The dated register separates merged, open and closed-unmerged submissions and explains the two archived rejections.
 
-Some merged work:
+Selected merged contributions across Python tooling, type checking, scientific utilities and developer infrastructure:
 
-| Project | Contribution | Evidence |
+| Project | Contribution | Upstream evidence |
 | --- | --- | --- |
+| **pandas-stubs** | Preserve Series element types through scalar indexers | [Merged PR #2085](https://github.com/pandas-dev/pandas-stubs/pull/2085) |
+| **asttokens** | Add Token.exact_type compatibility with Python tokenize | [Merged PR #188](https://github.com/gristlabs/asttokens/pull/188) |
 | **Pydash** | Serialize overlapping `once` calls across threads | [Merged PR #406](https://github.com/dgilland/pydash/pull/406) |
 | **pyjson5** | Return an error tuple when parsing empty input | [Merged PR #154](https://github.com/dpranke/pyjson5/pull/154) |
+| **python-benedict** | Preserve decimal precision when parsing integers | [Merged PR #658](https://github.com/fabiocaccamo/python-benedict/pull/658) |
+| **PySAD** | Align utility bounds with the documented Python float return types | [Merged PR #721](https://github.com/selimfirat/pysad/pull/721) |
+| **CrossTL** | Import Slang point-size outputs as the CrossGL built-in | [Merged PR #4484](https://github.com/CrossGL/crosstl/pull/4484) |
 | **Wheelgap** | Add offline checks to the Python lockfile API | [Merged PR #182](https://github.com/wheelgap/wheelgap/pull/182) |
 | **Mailsuite** | Strip CRLF terminators from captured email header values | [Merged PR #75](https://github.com/seanthegeek/mailsuite/pull/75) |
 | **TunnelScope** | Show receiver bind addresses in the text summary | [Merged PR #93](https://github.com/lazypanic999/tunnelscope/pull/93) |

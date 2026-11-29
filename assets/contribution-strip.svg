@@ -1,3 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170"><rect width="1200" height="170" rx="15" fill="#161b22"/><path d="M400 25V145M800 25V145" stroke="#343c46"/>
-<g fill="#dcb779" font-family="Georgia,serif" font-size="58"><text x="42" y="85">47</text><text x="442" y="85">24</text><text x="842" y="85">33</text></g>
-<g fill="#c1c7cf" font-family="monospace" font-size="16"><text x="42" y="125">UPSTREAM PRs SUBMITTED</text><text x="442" y="125">PRs MERGED</text><text x="842" y="125">REPOSITORIES</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title desc">
+<title id="title">100 upstream pull requests submitted, 56 merged, 85 repositories</title>
+<desc id="desc">Verified November 29, 2026. Contribution activity since October 25, 2026. Open and closed-unmerged submissions are documented in the contribution register.</desc>
+<rect width="1200" height="170" rx="15" fill="#161b22"/><path d="M400 25V132M800 25V132" stroke="#343c46"/>
+<g fill="#dcb779" font-family="Georgia,serif" font-size="58"><text x="42" y="82">100</text><text x="442" y="82">56</text><text x="842" y="82">85</text></g>
+<g fill="#c1c7cf" font-family="monospace" font-size="16"><text x="42" y="120">UPSTREAM PRs SUBMITTED</text><text x="442" y="120">PRs MERGED</text><text x="842" y="120">REPOSITORIES</text></g>
+<text x="42" y="151" fill="#a2aab6" font-family="monospace" font-size="12">VERIFIED 29 NOV 2026 · ACTIVITY SINCE 25 OCT 2026</text>
+</svg>
